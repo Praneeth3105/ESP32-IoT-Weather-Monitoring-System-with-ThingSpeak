@@ -216,5 +216,4 @@ This project demonstrates
 - Mobile App Dashboard
 - OLED Display
 - Data Logging using SD Card
-
 ---
