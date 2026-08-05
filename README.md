@@ -44,7 +44,6 @@ ESP32-IoT-Weather-Monitoring-System/
 ├── libraries.txt
 
 ```
-
 ---
 
 # 🔧 Components Used
@@ -80,7 +79,6 @@ ThingSpeak Cloud
       ▼
 Visualize Temperature & Humidity Charts
 ```
-
 ---
 
 # ▶ How to Run the Project
